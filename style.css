@@ -33,7 +33,7 @@ body{
     background-blend-mode: screen;
 }
 .header{
-    text-align: right; margin-right: 20px; color: aliceblue;
+    text-align: left; margin-left: 20px; color: aliceblue;
 }
 .text{
     color:aliceblue; margin-left: 20px; margin-top: 1%;
@@ -42,13 +42,13 @@ body{
     list-style-type: none; padding: 0px; margin: 0px; overflow: hidden;
 }
 .idk a{
-    text-decoration: none; padding: 15px; display: block; text-align: right; color:darkgray; font-size: large;
+    text-decoration: none; padding: 15px; display: block; text-align: left; color:darkgray; font-size: large;
 }
 .idk a:hover{
     background-color: dimgrey;
 }
 .idk li{
-    float: right;
+    float: left;
 }
 .about{
     color:floralwhite; margin-left: 15px; font-family: Montserrat; margin-bottom: 20px; float: left;
@@ -76,4 +76,7 @@ div.box{
 }
 .pfp{
     margin-right: 400px; float: right; margin-top: 6px;
+}
+.artist{
+    color: ghostwhite; text-align: right; font-size: medium; margin-top: 150px; margin-right: 400px;
 }
