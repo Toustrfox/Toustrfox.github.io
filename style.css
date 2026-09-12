@@ -51,10 +51,10 @@ body{
     float: right;
 }
 .about{
-    color:floralwhite; margin-left: 15px; font-family: Montserrat;
+    color:floralwhite; margin-left: 15px; font-family: Montserrat; margin-bottom: 20px; float: left;
 }
 .something{
-    color:ghostwhite; margin-left: 10px; font-family: Raleway; font-size: 2;
+    color:ghostwhite; margin-left: 15px; font-family: Raleway; font-size: 5; text-box-trim: trim-both;
 }
 .img1{
     margin-left: 15px; margin-top: 10px; margin-bottom: 10px;
@@ -69,4 +69,11 @@ body{
     background-color: dimgrey;
 }
 .idk2 li{
-    float: left;}
+    float: left;
+}
+div.box{
+    height: 300px; width: 400px; margin-left: 300px;
+}
+.pfp{
+    margin-right: 400px; float: right; margin-top: 6px;
+}
